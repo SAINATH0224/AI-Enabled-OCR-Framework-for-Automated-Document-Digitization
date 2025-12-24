@@ -1,0 +1,9 @@
+node_modules/
+.next/
+.env
+.env.local
+your-service-account.json
+invoice-management-project-*.json
+uploads/
+*.csv
+ANANTH_accessKeys.csv 
